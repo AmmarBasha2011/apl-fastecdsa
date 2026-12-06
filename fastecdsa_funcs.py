@@ -29,10 +29,6 @@ FASTECDSA_FUNCS = {
     "فاستيكدسا_وتيل_رفك6979": "fastecdsa.util.RFC6979",
     "فاستيكدسا_وتيل_رفك6979_جين_نونك": "fastecdsa.util.RFC6979.gen_nonce",
     "فاستيكدسا_وتيل_مود_سقرت": "fastecdsa.util.mod_sqrt",
-    "فاستيكدسا_يدسا_سيجن_يد_25519": "fastecdsa.eddsa.sign_ed25519",
-    "فاستيكدسا_يدسا_سيجن_يد_448": "fastecdsa.eddsa.sign_ed448",
-    "فاستيكدسا_يدسا_فيريفي_يد_25519": "fastecdsa.eddsa.verify_ed25519",
-    "فاستيكدسا_يدسا_فيريفي_يد_448": "fastecdsa.eddsa.verify_ed448",
     "فاستيكدسا_يكدسا_سيجن": "fastecdsa.ecdsa.sign",
     "فاستيكدسا_يكدسا_فيريفي": "fastecdsa.ecdsa.verify",
     "فاستيكدسا_يكدسا_يكدسا_خطأ": "fastecdsa.ecdsa.EcdsaError",
@@ -75,8 +71,6 @@ FASTECDSA_FUNCS = {
 }
 
 FASTECDSA_CONSTS = {
-    "فاستيكدسا_يدسا_Q448": "fastecdsa.eddsa.Q448",
-    "فاستيكدسا_يدسا_ق2519": "fastecdsa.eddsa.Q25519",
     "فاستيكدسا_ينكودينج_اسن_1_BIT_نص": "fastecdsa.encoding.asn1.BIT_STRING",
     "فاستيكدسا_ينكودينج_اسن_1_OCTET_نص": "fastecdsa.encoding.asn1.OCTET_STRING",
     "فاستيكدسا_ينكودينج_اسن_1_باراميتيرس": "fastecdsa.encoding.asn1.PARAMETERS",
@@ -98,7 +92,7 @@ FASTECDSA_CONSTS = {
     "فاستيكدسا_ينكودينج_دير_ينتيجير": "fastecdsa.encoding.der.INTEGER",
 }
 
-IMPORT_MODULES = ['fastecdsa', 'fastecdsa.benchmark', 'fastecdsa.curve', 'fastecdsa.ecdsa', 'fastecdsa.eddsa', 'fastecdsa.encoding', 'fastecdsa.encoding.asn1', 'fastecdsa.encoding.der', 'fastecdsa.encoding.pem', 'fastecdsa.encoding.sec1', 'fastecdsa.encoding.util', 'fastecdsa.keys', 'fastecdsa.rust', 'fastecdsa.util']
+IMPORT_MODULES = ["fastecdsa", "fastecdsa.benchmark", "fastecdsa.curve", "fastecdsa.ecdsa", "fastecdsa.encoding", "fastecdsa.encoding.asn1", "fastecdsa.encoding.der", "fastecdsa.encoding.pem", "fastecdsa.encoding.sec1", "fastecdsa.encoding.util", "fastecdsa.keys", "fastecdsa.rust", "fastecdsa.util"]
 IMPORT_CHECK = r"(?<![\w.])(?:fastecdsa)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
