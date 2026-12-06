@@ -24,7 +24,7 @@ pip install fastecdsa
 
 ## الكلمات اللي بتضيفها
 
-**84 عنصراً عربياً** (الدوال: 63، الثوابت: 21).
+**78 عنصراً عربياً** (الدوال: 59، الثوابت: 19).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -48,10 +48,6 @@ pip install fastecdsa
 | `فاستيكدسا_وتيل_رفك6979` | `fastecdsa.util.RFC6979` | دالة |
 | `فاستيكدسا_وتيل_رفك6979_جين_نونك` | `fastecdsa.util.RFC6979.gen_nonce` | دالة |
 | `فاستيكدسا_وتيل_مود_سقرت` | `fastecdsa.util.mod_sqrt` | دالة |
-| `فاستيكدسا_يدسا_سيجن_يد_25519` | `fastecdsa.eddsa.sign_ed25519` | دالة |
-| `فاستيكدسا_يدسا_سيجن_يد_448` | `fastecdsa.eddsa.sign_ed448` | دالة |
-| `فاستيكدسا_يدسا_فيريفي_يد_25519` | `fastecdsa.eddsa.verify_ed25519` | دالة |
-| `فاستيكدسا_يدسا_فيريفي_يد_448` | `fastecdsa.eddsa.verify_ed448` | دالة |
 | `فاستيكدسا_يكدسا_سيجن` | `fastecdsa.ecdsa.sign` | دالة |
 | `فاستيكدسا_يكدسا_فيريفي` | `fastecdsa.ecdsa.verify` | دالة |
 | `فاستيكدسا_يكدسا_يكدسا_خطأ` | `fastecdsa.ecdsa.EcdsaError` | دالة |
@@ -91,8 +87,6 @@ pip install fastecdsa
 | `فاستيكدسا_ينكودينج_وتيل_بايتات_إلى_صحيح` | `fastecdsa.encoding.util.bytes_to_int` | دالة |
 | `فاستيكدسا_ينكودينج_وتيل_صحيح_إلى_بايتات` | `fastecdsa.encoding.util.int_to_bytes` | دالة |
 | `فاستيكدسا_ينكودينج_وتيل_صحيح_بيتيلين` | `fastecdsa.encoding.util.int_bytelen` | دالة |
-| `فاستيكدسا_يدسا_Q448` | `fastecdsa.eddsa.Q448` | ثابت |
-| `فاستيكدسا_يدسا_ق2519` | `fastecdsa.eddsa.Q25519` | ثابت |
 | `فاستيكدسا_ينكودينج_اسن_1_BIT_نص` | `fastecdsa.encoding.asn1.BIT_STRING` | ثابت |
 | `فاستيكدسا_ينكودينج_اسن_1_OCTET_نص` | `fastecdsa.encoding.asn1.OCTET_STRING` | ثابت |
 | `فاستيكدسا_ينكودينج_اسن_1_باراميتيرس` | `fastecdsa.encoding.asn1.PARAMETERS` | ثابت |
