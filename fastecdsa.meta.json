@@ -1,0 +1,46 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "فاستيكدسا_يدسا_سيجن_يد_25519",
+   "path": "fastecdsa.eddsa.sign_ed25519"
+  },
+  {
+   "name": "فاستيكدسا_يدسا_سيجن_يد_448",
+   "path": "fastecdsa.eddsa.sign_ed448"
+  },
+  {
+   "name": "فاستيكدسا_يدسا_فيريفي_يد_25519",
+   "path": "fastecdsa.eddsa.verify_ed25519"
+  },
+  {
+   "name": "فاستيكدسا_يدسا_فيريفي_يد_448",
+   "path": "fastecdsa.eddsa.verify_ed448"
+  },
+  {
+   "name": "فاستيكدسا_يدسا_Q448",
+   "path": "fastecdsa.eddsa.Q448"
+  },
+  {
+   "name": "فاستيكدسا_يدسا_ق2519",
+   "path": "fastecdsa.eddsa.Q25519"
+  }
+ ],
+ "words_after": 78,
+ "funcs": 59,
+ "consts": 19,
+ "import_modules": [
+  "fastecdsa",
+  "fastecdsa.benchmark",
+  "fastecdsa.curve",
+  "fastecdsa.ecdsa",
+  "fastecdsa.encoding",
+  "fastecdsa.encoding.asn1",
+  "fastecdsa.encoding.der",
+  "fastecdsa.encoding.pem",
+  "fastecdsa.encoding.sec1",
+  "fastecdsa.encoding.util",
+  "fastecdsa.keys",
+  "fastecdsa.rust",
+  "fastecdsa.util"
+ ]
+}
