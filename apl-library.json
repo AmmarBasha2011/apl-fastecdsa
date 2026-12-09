@@ -1,20 +1,20 @@
 {
-  "name": "fastecdsa",
-  "package": "fastecdsa",
-  "version": "1.0.0",
-  "title": "مكتبة fastecdsa — مكتبة fastecdsa للغة APL للغة APL",
-  "description": "مكتبة fastecdsa للغة APL. كلمات عربية للغة APL تلف حزمة fastecdsa.",
-  "entry": "fastecdsa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastecdsa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastecdsa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastecdsa"
+ "name": "fastecdsa",
+ "package": "fastecdsa",
+ "version": "1.0.0",
+ "title": "مكتبة fastecdsa للغة APL",
+ "description": "مكتبة fastecdsa للغة APL. كلمات عربية للغة APL تلف حزمة fastecdsa.",
+ "entry": "fastecdsa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastecdsa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastecdsa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastecdsa"
 }
