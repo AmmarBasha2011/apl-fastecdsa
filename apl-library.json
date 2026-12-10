@@ -3,7 +3,7 @@
  "package": "fastecdsa",
  "version": "1.0.0",
  "title": "مكتبة fastecdsa للغة APL",
- "description": "مكتبة fastecdsa للغة APL. كلمات عربية للغة APL تلف حزمة fastecdsa.",
+ "description": "توقيع رقمي سريع بالمنحنيات الإهليلجية بأسماء عربية: Ed25519 وEd448.",
  "entry": "fastecdsa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
